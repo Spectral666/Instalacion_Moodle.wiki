@@ -1,0 +1,3 @@
+# Instalación Moodle 3.10.1+ en Windows 10
+## Requisitos previos
+Para poder instalar Moodle en local, deberemos de tener un servidor local el cual nos permita crear una base de datos, ya que Moodle utiliza php y MySQL con MariaDB, para ello le dejo un enlace donde explico el proceso de instalación de xampp y su respectiva base de datos: [Instalación de XAMPP y creación de database](https://github.com/Spectral666/UF3A4-worpress/wiki/Documentaci%C3%B3n-Instalaci%C3%B3n-Wordpress-LOCAL).
