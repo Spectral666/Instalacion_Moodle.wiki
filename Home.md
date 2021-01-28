@@ -58,3 +58,20 @@ Una vez dentro, nos abrirá un documento de texto, donde buscaremos y quitaremos
 
 Cuando hayamos cambiado los parámetros de xampp, recargamos la página y os tendrá que aparecer todo perfecto, y cuando bajemos para continuar, nos aparecerá lo que se muestra en la imagen de abajo.
 ![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/13requisitos.PNG)
+
+Una vez hecho todo lo anterior, se nos comenzará a instalar, y esperaremos a que nos aparezca lo siguiente.
+
+### Configuración de Usuario
+En este apartado, ya habremos instalado Moodle, en este momento deberemos de crear un usuario. Aquí lo configuráis a vuestra manera.
+
+![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/15usuarionombre.PNG)
+
+### Ajustes de la página central
+Aquí simplemente deberemos de poner un nombre a la página, podemos poner una descripción a nuestro gusto...
+
+![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/16nombre%20del%20sitio.PNG)
+
+### INSTALACIÓN COMPLETADA
+Y ya estaría!!! Habiendo configurado todo lo anterior deberíamos de tener instalado ya correctamente Moodle en nuestro servidor local!!!
+
+![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/17final.PNG)
