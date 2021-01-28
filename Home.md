@@ -41,4 +41,20 @@ Aceptamos los términos y condiciones de Moodle:
 
 ![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/8terminosmoodle.PNG)
 
-### Posible ERROR en la configuración de XAMPP
+### Posible ERROR en la configuración de XAMPP para los requisitos de Moodle
+En mi caso no ha sucedido los errores, porque lo cambié previamente. Pero es muy probable que en los requisitos de la instalación de Moodle, aparezcan ciertos parámetros que necesitan ser cambiados para poder usarlo y continuar con la instalación de Moodle.
+Para arreglar estos errores, que se deben a una configuración que se ha de hacer en nuestro servidor localhost de xampp.
+
+![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/12error.PNG)
+
+Para ello, nos dirigiremos a nuestro panel de xampp y en la configuración de xampp, presionaremos en "PHP(php.ini)"
+
+![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/9error.PNG)
+
+Una vez dentro, nos abrirá un documento de texto, donde buscaremos y quitaremos el punto y coma inicial de los parámetros subrayados en las imágenes de abajo. A continuación guardamos los cambios.
+
+![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/10errorintl.PNG)
+![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/11errorsoap_xmlrpc.PNG)
+
+Cuando hayamos cambiado los parámetros de xampp, recargamos la página y os tendrá que aparecer todo perfecto, y cuando bajemos para continuar, nos aparecerá lo que se muestra en la imagen de abajo.
+![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/13requisitos.PNG)
