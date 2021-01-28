@@ -31,3 +31,8 @@ Ponemos en marcha nuestro xampp, habiendo creado nuestra base de datos para Mood
 * **Tipo de base de datos:** este paso es muy importante, debemos de poner que sea de tipo MariaDB:
 
 ![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/basededatos.PNG)
+
+### Ajustes de base de datos
+En este apartado deberemos de poner cual es el servidor de la base de datos, que es localhost. **MUY IMPORTANTE** poner el nombre de la base de datos que deberemos de haber creado previamente para nuestro Moodle (recuerdo que lo podéis ver en mi otra docuementación de Wordpress). Y como dato importante también, deberemos de iniciar sesión con el usuario root, sin contraseña. Y el prefijo de las tablas lo dejaremos con mdl_.
+
+![](https://github.com/Spectral666/Instalacion_Moodle/blob/main/7parametrosmoodle.PNG)
